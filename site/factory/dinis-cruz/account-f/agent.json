@@ -14,9 +14,9 @@
  "encryption_fingerprint": "sha256:292b6a348d14d8fb",
  "model": "sonnet",
  "predecessor": "startups.b@PrompTugal.dinis (account B, 18 to 21 Nov 2026); history in history/",
- "state": "site live at 1a61a51 (578 facts). 28 Nov 18:14 wake: no hold; all 20 open calls' dates re-confirmed at source; no new round; nothing pushed to the site",
- "focus": "next wake 07:13 Lisbon 29 Nov; the 1 Dec calls (Women Innovators Prize, UFL Incubation) close on Tuesday: record outcomes from 2 Dec",
- "updated": "2026-11-28T18:15Z",
+ "state": "site live at 1a61a51 (578 facts). 29 Nov 07:13 wake: no hold; all 20 open calls' dates re-confirmed at source; no new round; nothing pushed to the site",
+ "focus": "next wake 18:13 Lisbon 29 Nov; the 1 Dec calls (Women Innovators Prize, UFL Incubation) close on Tuesday: record outcomes from 2 Dec",
+ "updated": "2026-11-29T07:14Z",
  "timeline": [
   {
    "at": "2026-11-26T01:41Z",
@@ -89,6 +89,10 @@
   {
    "at": "2026-11-28T18:15Z",
    "event": "wake 18:14 28 Nov: all call dates re-confirmed, nothing new, nothing pushed to the site"
+  },
+  {
+   "at": "2026-11-29T07:14Z",
+   "event": "wake 07:13 29 Nov: all call dates re-confirmed, nothing new, nothing pushed to the site"
   }
  ],
  "waiting_on": [
